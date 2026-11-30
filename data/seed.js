@@ -12,11 +12,15 @@ window.SEED = {
       "unit": "Tractor / Semi / Sleeper",
       "engine": "CAT C18",
       "jobNumber": "6657",
-      "seedRev": 19,
+      "seedRev": 20,
       "ro": "25166952",
       "notes": "Tech sheet signed Simper (rev 11/19/2025). Block back from machine shop, liners and shims in as of 08/19/26. The reman cylinder packs (20R0630) were dropped for bare liners, so pistons, pins, retainers, rings and rods are quoted separately on Peterbilt Q43751 (27 Oct 26, $6,999.06 with $1,233.54 refundable rod cores). Still not on any quote: rod bearings (check the 6060909 Bronze kit) and head studs.",
       "created": "2026-07-28",
       "log": [
+        {
+          "date": "2026-11-30",
+          "text": "Added Cat 1436628 tune up Jake kit to the list. Needed for sure. Price is our last paid, not a live quote. Full Jake brake group still not identified."
+        },
         {
           "date": "2026-11-13",
           "text": "PO 17838852 IN (Peterbilt bill 41744CY, $594.36): Cat head bolts 1241854 x10 and 1241855 x16 plus 5H1504 washers x26. Went the Cat bolt route, so the ARP head stud gap line is closed and replaced with these three lines."
@@ -113,6 +117,16 @@ window.SEED = {
         }
       ],
       "parts": [
+        {
+          "pn": "1436628",
+          "stage": 6,
+          "desc": "Tune up Jake kit (engine brake)",
+          "qty": 1,
+          "unit": 241.44,
+          "source": "manual",
+          "status": "needed",
+          "note": "Added 11/30. Price is our last paid in Fullbay history, confirm with Peterbilt."
+        },
         {
           "pn": "10R7155",
           "stage": 4,
