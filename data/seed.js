@@ -12,11 +12,15 @@ window.SEED = {
       "unit": "Tractor / Semi / Sleeper",
       "engine": "CAT C18",
       "jobNumber": "6657",
-      "seedRev": 20,
+      "seedRev": 21,
       "ro": "25166952",
       "notes": "Tech sheet signed Simper (rev 11/19/2025). Block back from machine shop, liners and shims in as of 08/19/26. The reman cylinder packs (20R0630) were dropped for bare liners, so pistons, pins, retainers, rings and rods are quoted separately on Peterbilt Q43751 (27 Oct 26, $6,999.06 with $1,233.54 refundable rod cores). Still not on any quote: rod bearings (check the 6060909 Bronze kit) and head studs.",
       "created": "2026-07-28",
       "log": [
+        {
+          "date": "2026-12-07",
+          "text": "Rocker shafts needed now: Cat 3078322 (307-8322), 3 per engine. Rocker arms are NOT needed yet, they come later. Shaft price is our last paid (2022), not a live quote. Confirm both against the engine serial number."
+        },
         {
           "date": "2026-11-30",
           "text": "Added Cat 1436628 tune up Jake kit to the list. Needed for sure. Price is our last paid, not a live quote. Full Jake brake group still not identified."
@@ -117,6 +121,26 @@ window.SEED = {
         }
       ],
       "parts": [
+        {
+          "pn": "3078322",
+          "stage": 6,
+          "desc": "Shaft, rocker arm (Cat 307-8322)",
+          "qty": 3,
+          "unit": 379.13,
+          "source": "manual",
+          "status": "needed",
+          "note": "Added 12/7. NEEDED NOW. 3 per engine. Price is our last paid (2022), confirm with Peterbilt. Aftermarket cross: PAI 392130."
+        },
+        {
+          "pn": "ROCKER-ARMS-LATER",
+          "stage": 6,
+          "desc": "Rocker arms, full set (18: 6 intake, 6 exhaust, 6 injector)",
+          "qty": 1,
+          "unit": null,
+          "source": "gap",
+          "status": "needed",
+          "note": "Added 12/7. NOT YET, needed later. Last set we bought (4/2026): 20R3318 x6 $157.14, 20R3321 x6 $217.07, 20R3322 x6 $251.71, about $3,755 plus cores. Other sets in our history: 20R3317 x12 + 20R3319 x6. The right set depends on the engine serial number."
+        },
         {
           "pn": "1436628",
           "stage": 6,
